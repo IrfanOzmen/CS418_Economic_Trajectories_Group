@@ -1,4 +1,4 @@
-**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 
 # CS418_Economic_Trajectories_Group
 Group members: Irfan, Briana, Masa, Harsh
