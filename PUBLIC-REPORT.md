@@ -2,8 +2,10 @@
 
 Paragraph(s) of prose, about 250–350 words in total...
 
-![Figure title that states the point](report-inspections.png)
+![Figure title that states the point](figures/report-inspections.png)
+
 
 More prose...
 
-![Figure title that states the point](report-review-count.png)
+
+![Figure title that states the point](figures/report-review-count.png)
