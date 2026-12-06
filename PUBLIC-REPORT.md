@@ -1,4 +1,6 @@
-# (title with the main finding in plain language)
+# Public Report
+
+## (title with the main finding in plain language)
 
 Paragraph(s) of prose, about 250–350 words in total...
 
