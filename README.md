@@ -6,6 +6,8 @@ Group members: Irfan, Briana, Masa, Harsh
 
 Revised: What characteristics of restaurants, such as proximity to similar businesses, review volume, ratings, review negativity score, and how long a business stayed open, help predict a restaurant's likelihood of closure?
 
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 ## Main Findings (Narrative Analysis)
 
 - Finding 1: Google marked 52.0% of restaurants in the lowest review-count quartile as permanently closed, versus 7.0% in the highest.
