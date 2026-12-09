@@ -10,4 +10,4 @@ About 24-25% of restaurants with 188 or fewer reviews were marked closed, compar
 
 ![Figure title that states the point](figures/report-review-count.png)
 
-More prose...
+Restaurants which have a lower number of Google reviews are at greater risk of being labelled as permanently shut. Therefore it appears that a restaurant’s number of online reviews can serve as a suitable measure for predicting its likelihood of becoming permanently closed. Alongside this, variables including customer numbers, restaurant age and general popularity may also play a part in determining a restaurants closing risk.
